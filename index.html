@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIELD DIRECTIVE // KDS // VANIMKO // AM-01</title>
+<title>OPERATIONS BRIEF // LURKER // CTRG GROUP 03 // AM-01</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -11,7 +11,6 @@
     --black-mid:    #0e0e0e;
     --black-card:   #131313;
     --black-light:  #1a1a1a;
-    --black-lift:   #202020;
     --border:       #282828;
     --border-soft:  #1e1e1e;
     --white:        #ececec;
@@ -27,7 +26,6 @@
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-
   html { scroll-behavior: smooth; }
 
   body {
@@ -38,36 +36,28 @@
     line-height: 1.75;
     color: var(--white);
     padding: 36px 20px 56px;
-    background-image:
-      radial-gradient(ellipse at 50% 0%, rgba(192,17,26,0.04) 0%, transparent 55%);
+    background-image: radial-gradient(ellipse at 50% 0%, rgba(192,17,26,0.04) 0%, transparent 55%);
   }
 
-  /* ─── OUTER FRAME ─── */
   .page {
     max-width: 880px;
     margin: 0 auto;
     background: var(--black);
     border: 1px solid var(--border);
-    box-shadow:
-      0 0 0 1px #000,
-      0 0 80px rgba(192,17,26,0.07),
-      0 32px 100px rgba(0,0,0,0.96);
+    box-shadow: 0 0 0 1px #000, 0 0 80px rgba(192,17,26,0.07), 0 32px 100px rgba(0,0,0,0.96);
     position: relative;
     overflow: hidden;
   }
 
-  /* subtle noise texture */
   .page::before {
     content: '';
     position: absolute;
     inset: 0;
-    background-image:
-      repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(255,255,255,0.008) 3px, rgba(255,255,255,0.008) 4px);
+    background-image: repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(255,255,255,0.008) 3px, rgba(255,255,255,0.008) 4px);
     pointer-events: none;
     z-index: 0;
   }
 
-  /* red left spine accent */
   .spine {
     position: absolute;
     top: 0; left: 0; bottom: 0;
@@ -78,7 +68,7 @@
 
   .page > *:not(.spine) { position: relative; z-index: 1; }
 
-  /* ─── CLASSIFICATION STRIPE ─── */
+  /* ── CLASSIFICATION STRIPE ── */
   .class-stripe {
     background: var(--red);
     color: #fff;
@@ -92,7 +82,7 @@
     border-bottom: 1px solid var(--red-dim);
   }
 
-  /* ─── HEADER ─── */
+  /* ── HEADER ── */
   .header {
     background: var(--black-mid);
     border-bottom: 1px solid var(--border);
@@ -105,18 +95,18 @@
     padding: 32px 36px 28px 40px;
     border-right: 1px solid var(--border);
     position: relative;
+    overflow: hidden;
   }
 
-  /* watermark hex pattern */
   .header-main::after {
-    content: 'KDS';
+    content: 'LURKER';
     position: absolute;
-    bottom: 14px;
-    right: 20px;
+    bottom: 8px;
+    right: 16px;
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 88px;
-    color: rgba(255,255,255,0.025);
-    letter-spacing: 6px;
+    font-size: 72px;
+    color: rgba(255,255,255,0.022);
+    letter-spacing: 8px;
     pointer-events: none;
     user-select: none;
     line-height: 1;
@@ -141,6 +131,7 @@
     width: 20px;
     height: 1px;
     background: var(--red);
+    flex-shrink: 0;
   }
 
   .doc-title {
@@ -182,8 +173,8 @@
     gap: 0;
   }
 
-  /* KDS logo */
-  .kds-logo {
+  /* ── LURKER emblem ── */
+  .lurker-emblem {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -192,8 +183,8 @@
     border-bottom: 1px solid var(--border);
   }
 
-  .logo-box {
-    width: 64px; height: 64px;
+  .emblem-box {
+    width: 68px; height: 68px;
     border: 2px solid var(--red);
     display: flex;
     flex-direction: column;
@@ -201,43 +192,42 @@
     justify-content: center;
     position: relative;
     background: var(--black);
-    box-shadow: 0 0 20px rgba(192,17,26,0.2), inset 0 0 20px rgba(192,17,26,0.04);
+    box-shadow: 0 0 24px rgba(192,17,26,0.18), inset 0 0 18px rgba(192,17,26,0.04);
   }
 
-  /* corner ticks on logo */
-  .logo-box::before, .logo-box::after {
+  .emblem-box::before, .emblem-box::after {
     content: '';
     position: absolute;
     width: 8px; height: 8px;
     border-color: var(--red-bright);
     border-style: solid;
   }
-  .logo-box::before { top: -2px; left: -2px; border-width: 2px 0 0 2px; }
-  .logo-box::after  { bottom: -2px; right: -2px; border-width: 0 2px 2px 0; }
+  .emblem-box::before { top: -2px; left: -2px; border-width: 2px 0 0 2px; }
+  .emblem-box::after  { bottom: -2px; right: -2px; border-width: 0 2px 2px 0; }
 
-  .logo-letters {
+  .emblem-letters {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 28px;
+    font-size: 26px;
     color: var(--white);
     letter-spacing: 4px;
     line-height: 1;
   }
 
-  .logo-rule {
-    width: 32px;
-    height: 1px;
+  .emblem-rule {
+    width: 32px; height: 1px;
     background: var(--red);
-    margin: 4px 0 2px;
+    margin: 4px 0 0;
   }
 
-  .logo-sub {
+  .emblem-sub {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 6px;
     letter-spacing: 2px;
     color: var(--white-muted);
     text-transform: uppercase;
-    margin-top: 8px;
+    margin-top: 9px;
     text-align: center;
+    line-height: 1.6;
   }
 
   .aside-field {
@@ -267,18 +257,18 @@
   .aside-value.red    { color: var(--red-bright); }
   .aside-value.silver { color: var(--silver-light); }
   .aside-value.dim    { color: var(--white-muted); font-weight: 400; font-size: 11px; letter-spacing: 1px; }
+  .aside-value.struck { color: var(--white-muted); text-decoration: line-through; font-weight: 400; font-size: 11px; }
 
-  /* ─── BODY ─── */
+  /* ── BODY ── */
   .body { padding: 34px 36px 36px 40px; }
 
-  /* ─── SECTION ─── */
+  /* ── SECTION ── */
   .section { margin-bottom: 36px; }
 
   .section-head {
     display: flex;
     align-items: stretch;
     margin-bottom: 18px;
-    gap: 0;
   }
 
   .sec-num {
@@ -324,7 +314,7 @@
     align-items: center;
   }
 
-  /* ─── META TABLE ─── */
+  /* ── META TABLE ── */
   .meta-table {
     width: 100%;
     border-collapse: collapse;
@@ -351,13 +341,12 @@
   }
   .meta-table tr:nth-child(even) td:last-child { background: var(--black-card); }
 
-  /* ─── FIELD ─── */
+  /* ── FIELD ── */
   .field {
     margin-bottom: 18px;
     padding-left: 16px;
     border-left: 2px solid var(--border);
   }
-  .field:hover { border-left-color: var(--red-dim); }
 
   .field-label {
     font-family: 'IBM Plex Mono', monospace;
@@ -375,7 +364,7 @@
     line-height: 1.8;
   }
 
-  /* ─── INTEL GRID ─── */
+  /* ── INTEL GRID ── */
   .intel-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -428,7 +417,7 @@
     letter-spacing: 1px;
   }
 
-  /* ─── NOTICE / ALERT ─── */
+  /* ── NOTICE / ALERT ── */
   .notice {
     border: 1px solid var(--border);
     border-left: 3px solid var(--silver);
@@ -471,44 +460,7 @@
     margin-bottom: 6px;
   }
 
-  /* ─── KDS INTERNAL NOTE (sinister undertone box) ─── */
-  .kds-internal {
-    border: 1px solid var(--border);
-    border-top: 2px solid var(--red-dim);
-    background: var(--black-card);
-    padding: 13px 16px 13px 42px;
-    margin: 18px 0;
-    font-size: 11.5px;
-    color: var(--white-muted);
-    line-height: 1.75;
-    position: relative;
-  }
-
-  .kds-internal::before {
-    content: 'KDS';
-    position: absolute;
-    left: 12px;
-    top: 13px;
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 11px;
-    color: var(--red-dim);
-    letter-spacing: 2px;
-    writing-mode: vertical-rl;
-    text-orientation: mixed;
-    transform: rotate(180deg);
-  }
-
-  .kds-internal-label {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 8px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--red-dim);
-    margin-bottom: 6px;
-  }
-
-  /* ─── STATUS TABLE ─── */
+  /* ── STATUS TABLE ── */
   .status-table {
     width: 100%;
     border-collapse: collapse;
@@ -557,7 +509,7 @@
   .s-unknown { color: var(--white-muted); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; }
   .s-caution { color: #d4a017; font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 1px; }
 
-  /* ─── TASK CARDS ─── */
+  /* ── TASK CARDS ── */
   .task {
     border: 1px solid var(--border);
     margin-bottom: 10px;
@@ -566,7 +518,6 @@
     overflow: hidden;
   }
 
-  /* subtle red glow on left of task */
   .task::before {
     content: '';
     position: absolute;
@@ -627,7 +578,7 @@
     line-height: 1.8;
   }
 
-  /* ─── ROE TABLE ─── */
+  /* ── ROE TABLE ── */
   .roe-table {
     width: 100%;
     border-collapse: collapse;
@@ -670,7 +621,7 @@
     border-right: 1px solid var(--border);
   }
 
-  /* ─── REDACTED ─── */
+  /* ── REDACTED ── */
   .redacted {
     background: var(--white-muted);
     color: var(--white-muted);
@@ -679,7 +630,7 @@
     font-size: 11px;
   }
 
-  /* ─── SIG BLOCK ─── */
+  /* ── SIG BLOCK ── */
   .sig-block {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -700,7 +651,7 @@
     text-transform: uppercase;
   }
 
-  /* ─── FOOTER ─── */
+  /* ── FOOTER ── */
   .footer {
     background: var(--black-mid);
     border-top: 1px solid var(--border);
@@ -718,13 +669,13 @@
     text-transform: uppercase;
   }
 
-  .footer-logo {
+  .footer-emblem {
     display: flex;
     align-items: center;
     gap: 8px;
   }
 
-  .footer-logo-box {
+  .footer-emblem-box {
     width: 28px; height: 28px;
     border: 1.5px solid var(--red-dim);
     display: flex;
@@ -733,19 +684,9 @@
     background: var(--black);
   }
 
-  .footer-logo-text {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 13px;
-    color: var(--white);
-    letter-spacing: 3px;
-    opacity: 0.5;
-  }
-
-  /* utility */
   .text-red    { color: var(--red-bright); }
   .text-silver { color: var(--silver-light); }
   .text-muted  { color: var(--white-muted); }
-  .text-dim    { color: #888; }
   .mono        { font-family: 'IBM Plex Mono', monospace; }
   .rule        { border: none; border-top: 1px solid var(--border); margin: 26px 0; }
 </style>
@@ -755,29 +696,28 @@
 <div class="page">
   <div class="spine"></div>
 
-  <!-- CLASSIFICATION STRIPE -->
-  <div class="class-stripe">⬛ &nbsp; RESTRICTED — KOVAC DEFENSE SERVICES — AUTHORISED PERSONNEL ONLY &nbsp; ⬛</div>
+  <div class="class-stripe">⬛ &nbsp; EYES ONLY — LURKER PERSONNEL — DESTROY IF CAPTURE IMMINENT &nbsp; ⬛</div>
 
   <!-- HEADER -->
   <div class="header">
     <div class="header-main">
-      <div class="org-line">Kovac Defense Services &nbsp;·&nbsp; Field Operations Division &nbsp;·&nbsp; Directive Ref: KDS-FD-VNK-AM01</div>
+      <div class="org-line">CTRG Group 03 &nbsp;·&nbsp; Independent Operation &nbsp;·&nbsp; Directive Ref: LURKER-OB-AM01-VNK</div>
       <div class="doc-title">OPERATIONS <span class="accent">BRIEF</span></div>
-      <div class="doc-sub">Amendment 01 &nbsp;·&nbsp; CTRG Group 03 — Vanimko AO &nbsp;·&nbsp; Phase IV — Direct Action</div>
+      <div class="doc-sub">Amendment 01 &nbsp;·&nbsp; Vanimko AO &nbsp;·&nbsp; Phase IV — Direct Action</div>
     </div>
 
     <div class="header-aside">
-      <div class="kds-logo">
-        <div class="logo-box">
-          <div class="logo-letters">KDS</div>
-          <div class="logo-rule"></div>
+      <div class="lurker-emblem">
+        <div class="emblem-box">
+          <div class="emblem-letters">CTRG</div>
+          <div class="emblem-rule"></div>
         </div>
-        <div class="logo-sub">Kovac Defense Services<br>Field Operations Division</div>
+        <div class="emblem-sub">Group 03 — LURKER<br>Independent Authority</div>
       </div>
 
       <div class="aside-field">
         <div class="aside-label">Classification</div>
-        <div class="aside-value red">Restricted</div>
+        <div class="aside-value red">Eyes Only</div>
       </div>
       <div class="aside-field">
         <div class="aside-label">Unit</div>
@@ -789,7 +729,11 @@
       </div>
       <div class="aside-field">
         <div class="aside-label">Higher HQ</div>
-        <div class="aside-value dim">NORTHSTAR (suspended)</div>
+        <div class="aside-value struck">NORTHSTAR</div>
+      </div>
+      <div class="aside-field">
+        <div class="aside-label">Current Support</div>
+        <div class="aside-value dim">WATCHER (CSAT — Provisional)</div>
       </div>
       <div class="aside-field">
         <div class="aside-label">Phase</div>
@@ -805,7 +749,7 @@
   <!-- BODY -->
   <div class="body">
 
-    <!-- SECTION 1: UNIT INFO -->
+    <!-- 01: UNIT INFO -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">01</div>
@@ -816,21 +760,16 @@
       <table class="meta-table">
         <tr><td>Unit</td><td>CTRG Group 03</td></tr>
         <tr><td>Callsign</td><td class="text-silver mono" style="font-weight:600;letter-spacing:3px;">LURKER</td></tr>
-        <tr><td>Higher HQ</td><td><span class="text-silver">NORTHSTAR</span> <span class="text-muted">(suspended)</span></td></tr>
+        <tr><td>Higher HQ</td><td><span style="text-decoration:line-through;color:var(--white-muted);">NORTHSTAR</span> &nbsp;<span class="text-muted mono" style="font-size:10px;letter-spacing:2px;">SUSPENDED</span></td></tr>
         <tr><td>Current Support</td><td>CSAT Intelligence Cell (provisional, callsign WATCHER)</td></tr>
         <tr><td>Area of Operations</td><td>Vanimko Region</td></tr>
         <tr><td>Current Phase</td><td class="text-red mono" style="font-weight:600;letter-spacing:2px;">Phase IV — Direct Action</td></tr>
         <tr><td>Status</td><td>NATO comms severed — operating on independent authority</td></tr>
-        <tr><td>Authority</td><td>LURKER command authority (NORTHSTAR authorization suspended)</td></tr>
+        <tr><td>Issued by</td><td>LURKER command authority (NORTHSTAR authorization suspended)</td></tr>
       </table>
-
-      <div class="kds-internal">
-        <div class="kds-internal-label">KDS Internal — Asset Tracking Note</div>
-        LURKER's severed chain of command and independent operational posture presents a window of opportunity. Asset is proceeding to Cynosure sites under its own authority with no oversight from NORTHSTAR. Recovery of compound data, synthesis documentation, and authorisation chain records from this operation is of primary commercial interest to KDS. LURKER is to be permitted to reach the objective. All further instructions to follow under separate directive.
-      </div>
     </div>
 
-    <!-- SECTION 2: BACKGROUND -->
+    <!-- 02: BACKGROUND -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">02</div>
@@ -844,30 +783,29 @@
       </div>
 
       <div class="field">
-        <div class="field-label">Phase II — Base Camp Engagement & Research Site Exploitation</div>
+        <div class="field-label">Phase II — Base Camp Engagement &amp; Research Site Exploitation</div>
         <div class="field-value">Upon returning to base camp with the two secured canisters, LURKER was engaged by a KDS force accompanied by an IDF CBRN specialist attachment. The IDF CBRN element managed to recover the two secured canisters but failed to secure associated precursor agents before being eliminated. The precursor agents remain unaccounted for. NATO Command (callsign NORTHSTAR) was informed of the situation and directed LURKER to stand down and return to standard observation tasking. LURKER declined to comply. Acting on an anonymous tip transmitted over a secure channel, LURKER proceeded to investigate a defunct research facility in the region. KDS personnel were present and actively preparing the site for demolition. LURKER engaged and neutralised them and extracted information identifying active manufacturing laboratories in Vanimko as the source of the agents. NORTHSTAR again directed the team to cease investigation and return to observation duties.</div>
       </div>
 
       <div class="field">
-        <div class="field-label">Phase III — Mossad Engagement & CSAT Contact</div>
+        <div class="field-label">Phase III — Mossad Engagement &amp; CSAT Contact</div>
         <div class="field-value">Communications with NORTHSTAR were cut. Shortly after, LURKER's base camp was engaged by a Mossad cleanup cell. The origin of the cleanup order is unknown. Compromise of the NORTHSTAR chain of command cannot be excluded. The fourth canister — unrecovered from the original crash site — is assessed to have been the device deployed in London. The attack was attributed publicly to CSAT, providing the political pretext to discredit CSAT and potentially trigger a broader response. Shortly after the attack, LURKER was contacted by a CSAT intelligence cell, which denied responsibility and characterised the deployment as a deliberate frame. CSAT offered transport and resources to pursue the investigation independently. They provided location data on fortified underground research laboratories recently acquired by Cynosure Pharmaceuticals in the Vanimko region, identified as likely repositories of critical intelligence relating to the agents, their manufacture, and the chain of authorisation behind their deployment. LURKER accepted.</div>
       </div>
     </div>
 
-    <!-- SECTION 3: CURRENT SITUATION -->
+    <!-- 03: CURRENT SITUATION -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">03</div>
         <div class="sec-title">Current Situation</div>
         <div class="sec-tag">SITREP</div>
       </div>
-
       <div class="field">
         <div class="field-value">LURKER is operating without NATO sanction, supported provisionally by CSAT intelligence. The fourth canister is assessed to have been deployed in London as part of a false flag attack publicly attributed to CSAT. The manufacturing infrastructure behind the agent is active and tied to Cynosure Pharmaceuticals. NORTHSTAR's reliability is unknown. All prior orders to stand down are disregarded. CSAT intelligence has additionally indicated the presence of one or more unidentified third-party actor groups operating in the region with interest in the same objectives. Affiliation, force composition, and intent are unconfirmed. CSAT has not elaborated further. These actors may be converging on Site 01, Site 02, or both, and may have arrived ahead of LURKER.</div>
       </div>
     </div>
 
-    <!-- SECTION 4: INTEL SUMMARY -->
+    <!-- 04: INTEL SUMMARY -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">04</div>
@@ -908,7 +846,7 @@
       </div>
     </div>
 
-    <!-- SECTION 5: THREAT ACTORS -->
+    <!-- 05: THREAT ACTORS -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">05</div>
@@ -954,7 +892,7 @@
       </table>
     </div>
 
-    <!-- SECTION 6: EXECUTION -->
+    <!-- 06: EXECUTION -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">06</div>
@@ -997,14 +935,9 @@
         </div>
         <div class="task-body">Consolidate team and all recovered materials at the designated CSAT pickup site. Confirm extraction window with CSAT cell prior to departure from last objective.</div>
       </div>
-
-      <div class="kds-internal">
-        <div class="kds-internal-label">KDS Internal — Exfil Intercept Window</div>
-        LURKER's exfiltration route and CSAT extraction window are of high operational interest. Intelligence recovered by LURKER from Site 01 and Site 02 represents significant commercial and strategic value. Interception of materials prior to handover to CSAT is to be coordinated with the Vanimko field cell under separate tasking. Do not compromise the asset before extraction is initiated.
-      </div>
     </div>
 
-    <!-- SECTION 7: COMMANDER'S INTENT -->
+    <!-- 07: COMMANDER'S INTENT -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">07</div>
@@ -1028,7 +961,7 @@
       </div>
     </div>
 
-    <!-- SECTION 8: ROE -->
+    <!-- 08: ROE -->
     <div class="section">
       <div class="section-head">
         <div class="sec-num">08</div>
@@ -1076,7 +1009,7 @@
       </table>
     </div>
 
-    <!-- SIGNATURE -->
+    <!-- SIG BLOCK -->
     <div class="sig-block">
       <div class="sig-line">
         ________________________<br>
@@ -1094,28 +1027,26 @@
         ________________________<br>
         Prepared by<br>
         Contractor Y. Fishl<br>
-        KDS Field Operations Div.
+        LURKER — Independent Op.
       </div>
     </div>
 
-  </div><!-- /body -->
+  </div>
 
   <!-- FOOTER -->
   <div class="footer">
-    <span class="footer-ref">KDS-FD-VNK-AM01 &nbsp;·&nbsp; CTRG Group 03 &nbsp;·&nbsp; Restricted</span>
-    <div class="footer-logo">
-      <div class="footer-logo-box">
-        <span style="font-family:'Bebas Neue',sans-serif;font-size:11px;color:#ececec;letter-spacing:2px;opacity:0.5;">KDS</span>
+    <span class="footer-ref">LURKER-OB-AM01-VNK &nbsp;·&nbsp; CTRG Group 03</span>
+    <div class="footer-emblem">
+      <div class="footer-emblem-box">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:10px;color:#ececec;letter-spacing:2px;opacity:0.4;">CTRG</span>
       </div>
-      <span class="footer-logo-text" style="font-size:10px;letter-spacing:2px;">KOVAC DEFENSE SERVICES</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--white-muted);opacity:0.4;text-transform:uppercase;">LURKER — Eyes Only</span>
     </div>
     <span class="footer-ref">Destroy if Capture Imminent</span>
   </div>
 
-  <!-- CLASSIFICATION STRIPE BOTTOM -->
-  <div class="class-stripe">⬛ &nbsp; RESTRICTED — KOVAC DEFENSE SERVICES — AUTHORISED PERSONNEL ONLY &nbsp; ⬛</div>
+  <div class="class-stripe">⬛ &nbsp; EYES ONLY — LURKER PERSONNEL — DESTROY IF CAPTURE IMMINENT &nbsp; ⬛</div>
 
 </div>
-
 </body>
 </html>
